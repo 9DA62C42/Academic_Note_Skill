@@ -1,34 +1,47 @@
-# Academic Note Skill
+# Academic Note Skills
 
-The goal of this project is to turn lectures, readings, and rough notes into study notes that preserve the source’s reasoning and help you test what you remember.
+Five LaTeX skills for lecture notes, workbooks and reference books. Each ZIP contains a `SKILL.md` guide and the LaTeX files that define its layout.
 
-## Try it
+| Download | Best for |
+| --- | --- |
+| [Dark Academia Notes](dark-academia-notes.zip) | Long-form proofs and examples in fine wine, sage and gold frames. |
+| [LaTeX Math Notes](latex-math-notes.zip) | Math and physics lectures with bold colour bars for definitions, theorems and examples. |
+| [Vintage Notes](vintage-notes-v3.zip) | Two-sided study notes with Libertine text and room for comments in the outer margin. |
+| [Vintage Exercises](vintage-exercises-v1.zip) | A companion workbook with numbered problems, dotted writing space, margin hints and page references to solutions. |
+| [5-Color Textbook](5-color-textbook.zip) | Reference books with a colour for each part, grammar patterns, sidebars and common mistakes. |
 
-Paste this prompt into an AI assistant, then attach or paste your source material.
+## Compare the layouts
 
-> Write study notes for a reader who is new to this topic. Start with the central question and answer it in one sentence. Define key terms as they appear, then explain how the evidence or derivation supports the answer.
->
-> Preserve assumptions, notation, and exceptions. Include page or slide references when available. Label any examples you add and flag gaps in the source.
->
-> Finish with a question I can answer from memory. Put the answer in a separate section so I can test myself first.
+The first three samples use the same eigenvector example. Vintage Exercises turns it into a problem to solve by hand. The textbook sample shows a German grammar lesson.
 
-## Example
+### Dark Academia Notes
 
-Suppose your lecture notes say “The sample mean is sensitive to outliers. The median depends on rank.”
+[![Thin rounded frames around the eigenvector definition, theorem and example](previews/dark-academia-notes.png)](previews/dark-academia-notes.png)
 
-### Why can one extreme value change the mean more than the median?
+[Download dark-academia-notes.zip](dark-academia-notes.zip)
 
-The mean uses every value’s magnitude, while the median depends on which values occupy the middle positions.
+### LaTeX Math Notes
 
-**Added example**  
-For the observations 2, 3, and 4, the mean and median are both 3. Replace 4 with 100 and the mean rises to 35. The median stays at 3 because 3 still occupies the middle position.
+[![Blue, red and orange title bars separate the three parts of the lesson](previews/latex-math-notes.png)](previews/latex-math-notes.png)
 
-**Review question**  
-If you replace 100 with 1,000, which statistic stays the same, and why?
+[Download latex-math-notes.zip](latex-math-notes.zip)
 
-<details>
-<summary>Show answer</summary>
+### Vintage Notes
 
-The median stays at 3. Increasing the largest observation leaves the order unchanged.
+[![A geometry note sits in the outer margin beside the definition](previews/vintage-notes.png)](previews/vintage-notes.png)
 
-</details>
+[Download vintage-notes-v3.zip](vintage-notes-v3.zip)
+
+### Vintage Exercises
+
+[![An eigenvalue problem with a hint, dot grid and solution page number](previews/vintage-exercises.png)](previews/vintage-exercises.png)
+
+[Download vintage-exercises-v1.zip](vintage-exercises-v1.zip)
+
+### 5-Color Textbook
+
+[![A German accusative lesson with a purple sentence pattern and an article warning](previews/5-color-textbook.png)](previews/5-color-textbook.png)
+
+[Download 5-color-textbook.zip](5-color-textbook.zip)
+
+_Samples are cropped excerpts rendered from the bundled templates. The two Vintage samples use XeLaTeX with Linux Libertine and default math fonts in place of the templates’ newtxmath setup._
